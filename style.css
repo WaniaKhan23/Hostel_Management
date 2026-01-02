@@ -1,0 +1,110 @@
+/* General Body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f4f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px 30px;
+    background: #fff;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+/* Heading */
+h1, h2, h3 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #3498db;
+    margin: 0 10px;
+}
+a:hover {
+    color: #2c3e50;
+}
+
+/* Buttons */
+input[type="submit"], button {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+input[type="submit"]:hover, button:hover {
+    background: #2c3e50;
+}
+
+/* Forms */
+form {
+    margin: 20px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+form input[type="text"], 
+form input[type="email"], 
+form input[type="password"], 
+form input[type="number"], 
+form select {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 200px;
+    transition: 0.3s;
+}
+form input:focus, form select:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+table th, table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+table th {
+    background: #3498db;
+    color: white;
+}
+table tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+/* Messages */
+p {
+    text-align: center;
+    font-weight: bold;
+}
+p.success {
+    color: green;
+}
+p.error {
+    color: red;
+}
+
+/* Header links */
+.header-links {
+    text-align: center;
+    margin-bottom: 20px;
+}
